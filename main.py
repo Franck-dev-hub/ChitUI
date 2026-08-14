@@ -312,4 +312,5 @@ if __name__ == "__main__":
     main()
 
     socketio.run(app, host='0.0.0.0', port=port,
-                 debug=debug, use_reloader=debug, log_output=True)
+                 debug=debug, use_reloader=debug, log_output=True,
+                 allow_unsafe_werkzeug=True)
