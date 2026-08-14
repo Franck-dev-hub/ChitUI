@@ -16,6 +16,16 @@ python main.py
 ```
 and then access the web interface on port 54780, e.g. http://127.0.0.1:54780/
 
+Alternatively, a Makefile is provided to run ChitUI as a background service:
+```
+make start     # start the server in the background
+make status    # check whether it is running
+make restart   # restart it
+make stop      # stop it
+make           # show the full list of commands
+```
+Logs are written to `/tmp/chitui.log`.
+
 ## Docker
 As ChitUI needs to broadcast UDP messages on your network segment, running ChitUI in a Docker container requires host networking to be enabled for the container:
 ```
